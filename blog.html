@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Corporate Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <div>Corporate Blog</div>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+  <h2>Add a New Blog</h2>
+  <input type="text" id="blogTitle" placeholder="Title">
+  <textarea id="blogContent" placeholder="Write something..."></textarea>
+  <button onclick="addBlog()">Add Blog</button>
+
+  <h2 style="margin-top:40px;">All Blogs</h2>
+  <div id="blogList"></div>
+</div>
+
+<div class="center">
+  &copy; 2025 Corporate Blog. All rights reserved.
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.30.0/dist/supabase.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
